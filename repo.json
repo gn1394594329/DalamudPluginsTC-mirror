@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.87",
+    "AssemblyVersion": "7.30.0.88",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.87/BossModReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.87/BossModReborn.zip",
-    "Changelog": "- 武裝聖域放浪神古神殿：腐氣持有者噴出範圍前約 3.6 秒標成散開、死亡宣告提示補滿血；折角騎士 寇黑加的正面順劈改為常駐危險區、長槍優先打；莫拉加加的靈魂熄滅不再誤當凝視而背對首領\n- 新增武裝聖域放浪神古神殿的整座副本障礙物圖，山中戰線澤梅爾要塞與水晶塔 暗之世界的圖補上錄影裡站過卻被當成牆的幾格：AI 尋路會避開牆、不再卡在站得到的地方",
-    "LastUpdate": 1795798242,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.88/BossModReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.88/BossModReborn.zip",
+    "Changelog": "- AI：詠唱技能因為腳下危險被暫緩時，不再同時擋住移動（原本會站著不動、技能也放不出來）\n- 創造機構阿尼德羅學院 克察爾科亞特爾：AI 去吃電球改成先以約 8 秒（電球連線到首領）為期限早點動身，還沒被吃的球到被吸走前仍會去吃\n- 創造機構阿尼德羅學院 克察爾科亞特爾：吃電球的 AI 提示改用電球真正被首領吸走的時間，不再整段把詠唱技能卡住\n- 水晶塔 暗之世界補上首領之間整段路的障礙物圖；地下靈殿塔姆・塔拉墓園、創造機構阿尼德羅學院、暗之世界原有的圖補上錄影裡站過卻被當成牆的幾格：AI 尋路會避開牆、不再卡在站得到的地方\n- 神兵要塞帝國南方堡 莉維亞：「魔導電漿」增幅版（讀條後連打 3 下全體傷害）補上全體傷害預告，WrathCombo 的自動減傷與補血會照時機處理\n- 新增死化奇美拉討伐戰模組：雷電咆哮標成甜甜圈（貼近王反而安全）、嘈雜的噪音出現後就標出它約 4.7 秒後爆開的範圍，吐息、蠍尾、寒冰眼照讀條畫\n- 水晶塔 暗之世界：安格拉・曼紐戰的「凶眼注目」（絕惡之魔的 3.7 秒讀條）標為全體傷害，戰鬥循環可以先開減傷\n- 水晶塔 暗之世界：地獄三頭犬「閃電」（沒有讀條也沒有標記，落在隨機一人腳下）改為照時間預測，判定前約 3 秒提示全員散開 8 碼\n- 水晶塔 暗之世界：暗黑之雲「潛地式波動砲」追擊範圍改成實際大小（追擊半徑 3、第一下半徑 8，原本一律畫成半徑 10），並改為追滿 17 下（原本 10 下，後段不再提示）",
+    "LastUpdate": 1795887201,
     "CategoryTags": [
       "Jobs"
     ]
@@ -1789,7 +1789,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "TC Toolbox",
     "InternalName": "TCToolbox",
-    "AssemblyVersion": "7.30.0.29",
+    "AssemblyVersion": "7.30.0.30",
     "Description": "台服自製的工具箱，把許多獨立的小功能做成模組，在設定視窗逐一開關。只有少數純顯示、只寫紀錄或備份設定的模組預設開啟，其餘預設關閉。\n- 背包・裝備：按住指定鍵右鍵搬移物品、快速交易、背包一鍵清倉、僱員批次取回、製作清單缺料與採買\n- 戰鬥・小隊：隊員招募的過濾、排序與自動刷新，F.A.T.E. 總覽與導航，天書奇談換格建議，紛爭前線目標面板與戰績\n- 公會・生活：角色總覽、公會合建素材一鍵全交、公會特效自動使用、自動園圃作業、自動餵食陸行鳥\n- 介面・雜項：周邊玩家統計、換世界與副本區面板、DailyDuty 未完成任務清單、插件設定自動備份\n- 急停模組：開啟後可用熱鍵或 /tcstopall 把所有會自己動的插件一次叫停\n- 指令 /tctoolbox 開啟設定視窗",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TCToolbox",
@@ -1814,10 +1814,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TCToolbox.png",
     "Punchline": "台服自製工具箱：背包、戰鬥、公會與介面的小功能模組。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.29/TCToolbox.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.29/TCToolbox.zip",
-    "Changelog": "- 自動物品頁面轉移：遊戲改版後找不到搬移用的遊戲函式時，右鍵轉移改為不動作並在聊天視窗提示，設定頁也會標出停用中的項目",
-    "LastUpdate": 1795868364
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.30/TCToolbox.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.30/TCToolbox.zip",
+    "Changelog": "- 前線目標面板：目標清單不再每一幀重建，減少記憶體配置\n- 前線目標面板：鳥瞰圖移到目標清單上方，不再被清單往下推；鳥瞰圖加上敵人密度霧，照陣營顏色標出附近敵人聚集處，人越多顏色越深（預設開，可在面板關閉）",
+    "LastUpdate": 1795884392
   },
   {
     "Author": "daemitus, MidoriKami",
