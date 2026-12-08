@@ -81,7 +81,7 @@
     "Author": "Herculezz",
     "Name": "AutoDuty",
     "InternalName": "AutoDuty",
-    "AssemblyVersion": "7.30.0.32",
+    "AssemblyVersion": "7.30.0.33",
     "Description": "讓角色沿著內建路線自動通過副本：按下開始後才接手，隨時可停止。可用親信戰友、劇情輔助器、冒險者分隊、多變迷宮或一般模式。\n- 需搭配 vnavmesh、BossModReborn 與一款戰鬥循環插件（WrathCombo，或 BossModReborn 的自動循環）\n- 自動升等：依等級挑選合適的副本循環練等，可自動換上最佳裝備\n- 排程器：多個副本依序跑，可存成播放清單重複使用\n- 輪次之間可自動修理、精製魔晶石、分解、籌備稀有品繳交，並交給 AutoRetainer 處理僱員\n- 同一場副本死亡達設定次數會自動停下；自己停下時發出通知，可搭配 TataruPraise 語音提醒\n- 指令 /ad 開啟主視窗，/ad start、/ad stop 開始與停止\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoDuty",
@@ -107,10 +107,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoDuty.png",
     "Punchline": "沿著內建路線自動通過副本，戰鬥交給戰鬥插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoDuty-v7.30.0.32/AutoDuty.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoDuty-v7.30.0.32/AutoDuty.zip",
-    "Changelog": "- 移除介面上的贊助連結與按鈕（原作者致謝保留在 README）",
-    "LastUpdate": 1796566784
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoDuty-v7.30.0.33/AutoDuty.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoDuty-v7.30.0.33/AutoDuty.zip",
+    "Changelog": "- 副本中走向指定物件時卡住不再無限等待：vnavmesh 回報 15 秒沒有進展就重新尋路，兩次仍走不動就跳過這一步並在聊天欄提示（需搭配新版 vnavmesh）",
+    "LastUpdate": 1796649690
   },
   {
     "Author": "Det",
@@ -153,7 +153,7 @@
     "Author": "кайт машина (Puni.sh)",
     "Name": "AutoRetainer",
     "InternalName": "AutoRetainer",
-    "AssemblyVersion": "7.30.0.36",
+    "AssemblyVersion": "7.30.0.37",
     "Description": "自動處理僱員探險與公會工坊的遠航探索：到期就收回成果並重新派出。輸入 /autoretainer 開啟。\n\n- 僱員探險：在傳喚鈴前自動收取探險成果並重新委託，可順便存提 Gil、把指定物品賣掉或交給僱員保管\n- 潛水艇與飛空艇：返航後自動收回並重新出航，內建航線規劃；可自動補買桶裝青磷水（預設關）\n- 多角色模式：輪流登入各角色處理到期的僱員與遠航探索；「跑一輪就回來」處理完自動換回原本的角色\n- 籌備稀有品：前往大國防聯軍繳交，並照兌換清單花掉軍票（需搭配 Lifestream）\n- 角色列表顯示各角色的軍票、理符受理限額等額度，快滿時在列上看得見\n- 探險或遠航返航時可請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoRetainer",
@@ -175,10 +175,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoRetainer.png",
     "Punchline": "自動收發僱員探險與公會潛水艇、飛空艇的遠航探索。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.36/AutoRetainer.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.36/AutoRetainer.zip",
-    "Changelog": "- 移除關於分頁的贊助按鈕（原作者致謝保留在 README）",
-    "LastUpdate": 1796566818,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.37/AutoRetainer.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.37/AutoRetainer.zip",
+    "Changelog": "- 遊戲啟動時自動登入等不到標題畫面時，不再連帶取消「啟動時開啟多角色模式」，並在聊天欄提示",
+    "LastUpdate": 1796695522,
     "CategoryTags": [
       "Inventory"
     ]
@@ -679,7 +679,7 @@
     "Author": "NightmareXIV",
     "Name": "Lifestream",
     "InternalName": "Lifestream",
-    "AssemblyVersion": "7.30.0.21",
+    "AssemblyVersion": "7.30.0.22",
     "Description": "用 /li 指令、傳送面板或地圖，快速前往其他世界、城內乙太之晶與住宅。\n- 跨界傳送：/li <世界名稱> 前往其他世界或資料中心；/li 不帶參數會回到自己原本的世界\n- 城內乙太之晶：/li <目的地>，或直接點區域地圖上的城內乙太之晶標記\n- 快捷目的地：市場佈告板、個人房屋、公會房屋、公寓、旅店、大國防聯軍、無人島、新月島、渴望灣與行星法恩娜等\n- 傳送面板與收藏視窗（/li panel）：搜尋、收藏與備註傳送點；乙太之光可設定自訂落點，抵達後自動走過去（需搭配 vnavmesh）\n- 地址簿、自訂指令別名、經好友名單前往好友的房屋（/li friend <好友名字>）\n- /li stop 中止目前所有傳送與移動\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Lifestream",
@@ -706,10 +706,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Lifestream.png",
     "Punchline": "用指令或面板快速前往其他世界、城內乙太之晶與住宅。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Lifestream-v7.30.0.21/Lifestream.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Lifestream-v7.30.0.21/Lifestream.zip",
-    "Changelog": "- 移除主視窗右上角的贊助按鈕（原作者致謝保留在 README）",
-    "LastUpdate": 1796566808
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Lifestream-v7.30.0.22/Lifestream.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Lifestream-v7.30.0.22/Lifestream.zip",
+    "Changelog": "- 飛行導航卡住不再空等 10 分鐘：vnavmesh 回報 30 秒沒有進展就從目前位置重算路線，兩次仍沒進展就停下並在聊天欄提示未抵達（需搭配新版 vnavmesh）",
+    "LastUpdate": 1796649662
   },
   {
     "Author": "apetih",
@@ -1229,7 +1229,7 @@
     "Author": "veyn",
     "Name": "vnavmesh",
     "InternalName": "vnavmesh",
-    "AssemblyVersion": "7.30.0.7",
+    "AssemblyVersion": "7.30.0.8",
     "Description": "自動在世界中移動角色的輔助工具，能巧妙地避開各種障礙物。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/vnavmesh",
@@ -1253,10 +1253,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/vnavmesh.png",
     "Punchline": "自動移動吧！",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.7/vnavmesh.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.7/vnavmesh.zip",
-    "Changelog": "- vnavmesh：設定分頁、自訂捷徑分頁與網格參數的欄位寬度照字級縮放，字放大時不再擠在一起",
-    "LastUpdate": 1796544120
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.8/vnavmesh.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.8/vnavmesh.zip",
+    "Changelog": "- 其他插件從背景執行緒叫 vnavmesh 停下或換路徑時，不再偶爾讓那一幀的移動更新中斷\n- 新增「路徑多久沒有進展」的查詢介面，給其他插件判斷卡住用（vnavmesh 自己的行為不變）",
+    "LastUpdate": 1796649698
   },
   {
     "Author": "Team Wrath",
@@ -1303,7 +1303,7 @@
     "Author": "cycleapple",
     "Name": "XIV 寶物地圖工具小幫手",
     "InternalName": "XivTreasureParty",
-    "AssemblyVersion": "7.30.0.9",
+    "AssemblyVersion": "7.30.0.11",
     "Description": "Dalamud 插件版本的 FFXIV 繁中寶物地圖工具小幫手。可與網頁版（https://cycleapple.github.io/xiv-tc-treasure-finder/）使用者混合組隊，即時同步同一份清單。支援建立/加入房間、手動新增寶物地圖、打開寶物地圖時自動選取、遊戲內開地圖打旗標、以自訂頻道指令（例如 /p 或 /cwl1）發送可點擊地圖連結、順序調整、完成勾選等。另外若有安裝 Mappy，可把隊伍清單裡尚未完成的藏寶點「全部」同時畫到 Mappy 的地圖上（不只一次一個旗標）。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/XivTreasureParty",
@@ -1330,10 +1330,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/XivTreasureParty.png",
     "Punchline": "繁中寶物地圖組隊協作，與網頁版即時共享同一個房間。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/XivTreasureParty-v7.30.0.9/XivTreasureParty.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/XivTreasureParty-v7.30.0.9/XivTreasureParty.zip",
-    "Changelog": "- 主視窗加上「顯示項目」選單，可分別隱藏各區塊與清單欄位；左右欄、左欄上下與成員清單高度可拖拉調整並記住",
-    "LastUpdate": 1796648315
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/XivTreasureParty-v7.30.0.11/XivTreasureParty.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/XivTreasureParty-v7.30.0.11/XivTreasureParty.zip",
+    "Changelog": "- 主視窗可以縮得更小：最小高度從 420 降到約 210，藏起整欄時最小寬度也跟著變窄",
+    "LastUpdate": 1796652234
   },
   {
     "Author": "daemitus, croizat",
@@ -1549,7 +1549,7 @@
     "Author": "Usagi, PlusoneChiang",
     "Name": "IINACT",
     "InternalName": "IINACT",
-    "AssemblyVersion": "7.30.0.17",
+    "AssemblyVersion": "7.30.0.18",
     "Description": "在遊戲內執行 FFXIV_ACT_Plugin 解析戰鬥數據，並提供相容 ACT／OverlayPlugin 的 WebSocket 服務給疊加層與紀錄工具使用，不需要另外安裝 ACT。\n- 本身不顯示疊加層；要在遊戲內顯示，需搭配 Crossingway\n- 戰鬥紀錄檔與 FFLogs Uploader 相容，可設定自動刪除舊紀錄\n- 網路資料只讀取，不修改、不送出\n- 對應台服的封包格式，cactbot 疊加層使用繁體中文語系\n- 解析元件會自動下載，只安裝已知版本\n- 輸入 /iinact 開啟主視窗，/endenc 結束目前的戰鬥\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/IINACT",
@@ -1574,16 +1574,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/IINACT.png",
     "Punchline": "免 ACT 的戰鬥數據解析插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/IINACT-v7.30.0.17/IINACT.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/IINACT-v7.30.0.17/IINACT.zip",
-    "Changelog": "- 疊加層連線來源紀錄改成只記主機名，不再記連線路徑",
-    "LastUpdate": 1796560408
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/IINACT-v7.30.0.18/IINACT.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/IINACT-v7.30.0.18/IINACT.zip",
+    "Changelog": "- IINACT：新版解析插件 3.0.3.7 的名稱表也套用載入預篩選，載入時少配置記憶體（技能／狀態名稱不變）\n- IINACT：認得新版解析插件 3.0.3.7（國際服 7.58 hotfix 版），不再每次載入都跳「不在已知版本清單」提示",
+    "LastUpdate": 1796650061
   },
   {
     "Author": "Ice",
     "Name": "Chilled Leves",
     "InternalName": "ChilledLeves",
-    "AssemblyVersion": "7.30.0.7",
+    "AssemblyVersion": "7.30.0.8",
     "Description": "理符任務輔助工具：讓你挑選想接的理符任務，並自動前往接取、執行與繳交。注意：必須先安裝 vnavmesh 才能使用。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ChilledLeves",
@@ -1608,16 +1608,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ChilledLeves.png",
     "Punchline": "理符任務，冰鎮上桌。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChilledLeves-v7.30.0.7/ChilledLeves.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChilledLeves-v7.30.0.7/ChilledLeves.zip",
-    "Changelog": "- 清理理符插件沒有用到的程式碼（插件行為不變）\n- 理符插件診斷：記下確認框文字、都市傳送網選單內容、到達時的高度差（只寫 log，不改行為）\n- 理符插件的視窗與自動化每幀少做重複工作（工作清單、主視窗、vnavmesh 狀態、已接理符判斷）\n- 優先理符刷取：執行中打開「選擇 NPC」不再讓自動化自己停掉；職業下拉只列支援的漁師並正確顯示；換提醒音效不必重載\n- 交納理符後不再於交納視窗關閉中的那幾幀重複按交納鈕\n- 卸載或更新插件時，執行中被跳過的理符不再從工作清單消失；按停止時先撤掉自己送給 vnavmesh 的移動\n- 理符自動化：釣魚理符只接清單上那一張、額度不夠的大規模理符改做下一張、卡住會自己停下並在聊天欄說明原因",
-    "LastUpdate": 1796547859
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChilledLeves-v7.30.0.8/ChilledLeves.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChilledLeves-v7.30.0.8/ChilledLeves.zip",
+    "Changelog": "- 移動途中卡住不再等 10 分鐘後當成已到：vnavmesh 回報 15 秒沒有進展就重新尋路，兩次仍沒進展就停止理符自動化並在聊天欄提示（需搭配新版 vnavmesh）",
+    "LastUpdate": 1796649661
   },
   {
     "Author": "Ice",
     "Name": "Ice's Cosmic Exploration",
     "InternalName": "ICE",
-    "AssemblyVersion": "7.30.0.96",
+    "AssemblyVersion": "7.30.0.97",
     "Description": "宇宙探索自動化：按下開始後自動接取、執行並回報宇宙探索任務，依你勾選的任務與優先順序進行，隨時可停止。\n- 採集、釣魚、製作任務代為完成：採集需搭配 vnavmesh，釣魚需搭配 AutoHook，製作需搭配 Artisan\n- 任務挑選規則：階級順序、沒金星的優先、取得金星後自動停用；任務表可依金星率、平均耗時等效益欄排序\n- 「全職業研究進度」視窗：一頁看各職業的宇宙工具階段與研究項目進度，可直接換到該職業\n- 自動購買宇宙信用點數商店的道具、轉宇宙好運道；達到指定等級或點數時自動停止\n- 機甲行動只顯示資訊（技能範圍、冷卻、事件時間），不施放技能、不走位、不報名\n- 指令 /ice 開啟主視窗，/ice start、/ice stop 開始與停止\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ICE",
@@ -1640,10 +1640,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ICE.png",
     "Punchline": "自動接取並完成宇宙探索任務，累積研究進度。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.96/ICE.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.96/ICE.zip",
-    "Changelog": "- 移除介面上的贊助連結與按鈕（原作者致謝保留在 README）",
-    "LastUpdate": 1796566799
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.97/ICE.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.97/ICE.zip",
+    "Changelog": "- 宇宙探索：走去修理／靈器 NPC、走回製作位置、走去緊急任務繳交點時卡住超過 15 秒會重新算路，重算 3 次仍卡住或 30 分鐘還沒走到就停止 ICE 並在聊天欄說明\n- 宇宙探索：移動卡住超過 15 秒會停下重新算路，重算 3 次仍卡住就停止 ICE 並在聊天欄說明，不再原地一直等或在半路開始釣魚",
+    "LastUpdate": 1796649668
   },
   {
     "Author": "Liza Carvelli",
@@ -2428,7 +2428,7 @@
     "Author": "Jukkales",
     "Name": "HoardFarm 天之御柱自動刷寶",
     "InternalName": "HoardFarm",
-    "AssemblyVersion": "7.30.0.7",
+    "AssemblyVersion": "7.30.0.8",
     "Description": "在天之御柱反覆進出、挖埋藏的寶藏。你手動按下開始後才會動，預設關閉。\n\n- 自動傳送到紅玉海找九星、用選好的存檔進入、使用魔陶器「感知寶藏」「隱形」，挖到寶藏後退出再重複（需事先準備好第 11 或第 21 層的存檔）\n- 可設定趟數、寶藏數或時間上限\n- 兩趟之間僱員探險回來時可停下並提示（不會替你開啟 AutoRetainer）\n- 載入插件、進區、登入都不會自己開始；取消勾選、/hoardfarm stop 或 TC Toolbox 的急停指令 /tcstopall 可立即停下\n- 不會把任何資料送給原作者或第三方\n- 需搭配 vnavmesh\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/HoardFarm",
@@ -2453,10 +2453,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/HoardFarm.png",
     "Punchline": "在天之御柱自動反覆挖埋藏的寶藏。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/HoardFarm-v7.30.0.7/HoardFarm.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/HoardFarm-v7.30.0.7/HoardFarm.zip",
-    "LastUpdate": 1796566788,
-    "Changelog": "- 移除介面上的贊助連結與按鈕（原作者致謝保留在 README）"
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/HoardFarm-v7.30.0.8/HoardFarm.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/HoardFarm-v7.30.0.8/HoardFarm.zip",
+    "LastUpdate": 1796650044,
+    "Changelog": "- 選天之御柱存檔前先確認那份存檔在第 11 或第 21 層，不是就停下並說明原因，不會拿深層存檔去刷"
   },
   {
     "Author": "Caraxi",
