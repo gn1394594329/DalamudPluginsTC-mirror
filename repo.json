@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.122",
+    "AssemblyVersion": "7.30.0.123",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.122/BossModReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.122/BossModReborn.zip",
-    "Changelog": "- 設定頁、自動循環預設組編輯、AI 管理、重播管理的欄位與按鈕寬度，以及各視窗的初始大小跟著字級放大（字放大時不再擠在一起）",
-    "LastUpdate": 1796648023,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.123/BossModReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.123/BossModReborn.zip",
+    "Changelog": "- 深宮自動喝藥：遇到會扣固定比例 HP 的全體攻擊（例：死者宮殿 180 層黃道隕石）時，等傷害打到再喝治療劑，不再滿血時先喝浪費掉",
+    "LastUpdate": 1796750116,
     "CategoryTags": [
       "Jobs"
     ]
@@ -1262,7 +1262,7 @@
     "Author": "Team Wrath",
     "Name": "Wrath Combo",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "7.30.0.43",
+    "AssemblyVersion": "7.30.0.49",
     "Description": "把連擊與互斥技能整合到單一按鍵的職業循環插件，PvE、PvP 皆可用。\n- 多數職業提供單鍵循環，也可逐項自訂要整合哪些技能\n- 自動循環：依設定自動執行輸出與治療循環；治療職業與赤魔道士等可自動復活倒地的隊友\n- 搭配 BossModReborn：依模組預告打斷或眩暈危險讀條、在死刑與全體傷害前開減傷，要求停手的機制期間暫停出招\n- 搭配 DailyDuty：怪物通緝令自動開打指定的目標可在戰鬥外直接出手\n- 可作為 AutoDuty 的戰鬥循環\n- 指令 /wrath 開啟主視窗，/wrath auto 切換自動循環\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/WrathCombo",
@@ -1289,12 +1289,12 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/WrathCombo.png",
-    "Changelog": "- BossMod 訂閱端註解：明寫 SafeWrapper.None 的理由改成正確的前提\n- 陣亡計時改以完整物件 id 查表\n- IPC 記錄在 Verbose／Debug 等級關閉時不再擷取呼叫堆疊\n- 自動循環讀設定時不再每次新建包裝物件\n- 減少每筆技能效果的記憶體配置；暈眩等遞減計數在效果過期後重新從 1 算起\n- 換職業／換區後的設定更新不再因為等太久而被整筆丟掉\n- 已登入時重新載入插件，快捷列技能替換不再在載入那一刻反覆擲例外\n- 遊戲改版後有遊戲函式解不到時，登入後在聊天欄提示一次哪些功能已停用\n- 自動循環：賢者輸出中插入靈橡清汁給隊友時，不再把選中的目標換成隊友",
+    "Changelog": "- 武士：進階模式沒勾過居合術子項的人，彼岸花、雪月花、燕回返照常會放\n- 武士：4～17 級會正常接陣風，有明鏡止水時不再被燕飛吃掉層數\n- 鐮刀：96 級起範圍循環不再把暴食給的處刑人浪費掉，留一格真北給暴食的判斷修正\n- 武僧：60 級前不再浪費震腳，26 級前範圍按鈕改打單體身形連段、40 級前範圍也會消耗鬥氣，1～3 級盜龍形不再卡住\n- 龍騎：龍劍不再只在紅蓮龍血中用、幻象衝不再常常放到過期，櫻花怒放提早補，40 級前範圍按鈕改打單體連段\n- 忍者：40～44 級會放斷絕、忍術滿層時照放雷遁、帶隱遁開怪先放攻其不備，月影雷獸在範圍與離近戰時也會用\n- 自動循環：移動中範圍技放不出來時改由單體出瞬發（黑魔等），範圍起手技還沒學會時直接打單體，忍者結印途中不再被範圍循環接手打成兔子\n- 舞者（進階）：劍舞子選項關掉時不再照放，範圍劍舞改讀範圍自己的門檻；即興表演只在身邊有人吃得到、而且不在技巧舞步結束窗時放\n- 舞者：舞伴走遠時不再反覆解除再換人，技巧舞步結束後照常放標準舞步，提拉納快過期時先放\n- 吟遊詩人（進階）：伶牙俐齒快照改用新設定（預設 5 秒，之前永遠不觸發），範圍第二風改讀範圍自己的門檻，換歌只在能力技空檔\n- 吟遊詩人（簡易）：範圍循環 12～44 級不再卡住失血箭，雜兵快死時不再上持續傷害，絕峰箭滿了不再久等",
     "Punchline": "把連擊與互斥技能整合到單一按鍵，並可自動循環。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.43/WrathCombo.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.43/WrathCombo.zip",
-    "LastUpdate": 1796494255,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.49/WrathCombo.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.49/WrathCombo.zip",
+    "LastUpdate": 1796752795,
     "CategoryTags": [
       "Jobs"
     ]
@@ -1789,7 +1789,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "TC Toolbox",
     "InternalName": "TCToolbox",
-    "AssemblyVersion": "7.30.0.56",
+    "AssemblyVersion": "7.30.0.57",
     "Description": "台服自製的工具箱，把許多獨立的小功能做成模組，在設定視窗逐一開關。只有少數純顯示、只寫紀錄或備份設定的模組預設開啟，其餘預設關閉。\n- 背包・裝備：右鍵快速搬移道具、交易視窗右鍵放入道具、背包一鍵收納、僱員批次取回、製作清單缺料與採買\n- 戰鬥・小隊：隊員招募的過濾、排序與自動刷新，F.A.T.E. 總覽與導航，天書奇談換格建議，紛爭前線目標面板與戰績\n- 公會・生活：角色總覽、公會合建素材一鍵全交、公會特效自動使用、自動園圃作業、自動餵食陸行鳥\n- 介面・雜項：周邊玩家統計、換世界與副本區面板、DailyDuty 未完成任務清單、插件設定自動備份\n- 急停模組：開啟後可用熱鍵或 /tcstopall 把所有會自己動的插件一次叫停\n- 指令 /tctoolbox 開啟設定視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TCToolbox",
@@ -1814,10 +1814,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TCToolbox.png",
     "Punchline": "台服自製工具箱：背包、戰鬥、公會與介面的小功能模組。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.56/TCToolbox.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.56/TCToolbox.zip",
-    "Changelog": "- 敵對列表顯示體力與詠唱：遊戲淡化成半透明的敵人列也會顯示體力與詠唱\n- 地圖圖示編號設定輸入不存在的編號時，設定視窗不再出錯，改在欄位旁顯示灰字「無此圖示」",
-    "LastUpdate": 1796564753
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.57/TCToolbox.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.57/TCToolbox.zip",
+    "Changelog": "- 新增「角色設定單向同步」：把一個角色的快速鍵、套裝列表、角色設定等（可逐項勾選）單向複製到其他角色，覆蓋前自動備份、可還原",
+    "LastUpdate": 1796709233
   },
   {
     "Author": "daemitus, MidoriKami",
