@@ -1262,7 +1262,7 @@
     "Author": "Team Wrath",
     "Name": "Wrath Combo",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "7.30.0.49",
+    "AssemblyVersion": "7.30.0.55",
     "Description": "把連擊與互斥技能整合到單一按鍵的職業循環插件，PvE、PvP 皆可用。\n- 多數職業提供單鍵循環，也可逐項自訂要整合哪些技能\n- 自動循環：依設定自動執行輸出與治療循環；治療職業與赤魔道士等可自動復活倒地的隊友\n- 搭配 BossModReborn：依模組預告打斷或眩暈危險讀條、在死刑與全體傷害前開減傷，要求停手的機制期間暫停出招\n- 搭配 DailyDuty：怪物通緝令自動開打指定的目標可在戰鬥外直接出手\n- 可作為 AutoDuty 的戰鬥循環\n- 指令 /wrath 開啟主視窗，/wrath auto 切換自動循環\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/WrathCombo",
@@ -1289,12 +1289,12 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/WrathCombo.png",
-    "Changelog": "- 武士：進階模式沒勾過居合術子項的人，彼岸花、雪月花、燕回返照常會放\n- 武士：4～17 級會正常接陣風，有明鏡止水時不再被燕飛吃掉層數\n- 鐮刀：96 級起範圍循環不再把暴食給的處刑人浪費掉，留一格真北給暴食的判斷修正\n- 武僧：60 級前不再浪費震腳，26 級前範圍按鈕改打單體身形連段、40 級前範圍也會消耗鬥氣，1～3 級盜龍形不再卡住\n- 龍騎：龍劍不再只在紅蓮龍血中用、幻象衝不再常常放到過期，櫻花怒放提早補，40 級前範圍按鈕改打單體連段\n- 忍者：40～44 級會放斷絕、忍術滿層時照放雷遁、帶隱遁開怪先放攻其不備，月影雷獸在範圍與離近戰時也會用\n- 自動循環：移動中範圍技放不出來時改由單體出瞬發（黑魔等），範圍起手技還沒學會時直接打單體，忍者結印途中不再被範圍循環接手打成兔子\n- 舞者（進階）：劍舞子選項關掉時不再照放，範圍劍舞改讀範圍自己的門檻；即興表演只在身邊有人吃得到、而且不在技巧舞步結束窗時放\n- 舞者：舞伴走遠時不再反覆解除再換人，技巧舞步結束後照常放標準舞步，提拉納快過期時先放\n- 吟遊詩人（進階）：伶牙俐齒快照改用新設定（預設 5 秒，之前永遠不觸發），範圍第二風改讀範圍自己的門檻，換歌只在能力技空檔\n- 吟遊詩人（簡易）：範圍循環 12～44 級不再卡住失血箭，雜兵快死時不再上持續傷害，絕峰箭滿了不再久等",
+    "Changelog": "- 騎士、戰士、絕槍戰士：異聞迷宮的異聞治療出廠門檻原本等於永不放，改成血量 30% 以下放\n- 絕槍戰士：進階模式補上簡易的無情 5 米判斷、範圍烈牙與續劍、範圍無情一轉好就開、72 級前範圍快溢出打爆發擊；修正進階範圍永遠不放鐵壁，雪仇與親疏自行出廠門檻等於永不放\n- 騎士：進階模式補上簡易的被鎖定時雪仇與壁壘，神聖領域與死刑預告盾陣不再等能力技窗，非首領戰不對快死的雜兵開戰逃反應\n- 武士：進階單體的奧義斬浪開了移動選項時，預備快到期（剩不到 2 個 GCD）移動中也照排，不再放到過期（新選項，預設開）\n- 忍者：進階補上隱遁開場的攻其不備、45 級前照放斷絕與奪取、活殺自在中不再排天地人、範圍的月影雷獸與為百雷銃留層；雷遁蓄層滿層時照放\n- 龍騎士：進階範圍 40 級前改走單體循環（新選項，預設開），範圍貫穿尖改成死天槍打不到（10 米外）才丟\n- 武僧：進階範圍在 26 級前改打單體身形、15～39 級改用鐵山鬥氣消耗鬥氣（同簡易模式），低等級副本與練級不再卡住\n- 舞者：進階模式補上簡易模式的「提拉納預備快過期先放」，伶俐高時不再讓劍舞一直搶在前面把提拉納放到過期\n- 吟遊詩人：進階模式補上簡易模式的行為：首領戰中的小怪預設不上持續傷害（可調）、猛者強擊轉好卻沒放時九天連箭與失血箭不再跟著停、範圍 18 級前會上毒咬箭\n- 占星術士：進階模式移動中沒有選目標時也會放光速（設定「目標血量門檻」為 0 時不再檢查目標，同簡易模式）",
     "Punchline": "把連擊與互斥技能整合到單一按鍵，並可自動循環。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.49/WrathCombo.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.49/WrathCombo.zip",
-    "LastUpdate": 1796752795,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.55/WrathCombo.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.55/WrathCombo.zip",
+    "LastUpdate": 1796759254,
     "CategoryTags": [
       "Jobs"
     ]
