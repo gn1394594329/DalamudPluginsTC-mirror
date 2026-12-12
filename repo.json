@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.133",
+    "AssemblyVersion": "7.30.0.137",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.133/BossModReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.133/BossModReborn.zip",
-    "Changelog": "- 迷宮挑戰通用雷達（圓形黑灰地形）改成以玩家為中心：走動時整張圖跟著你平順移動，不再跑到圓的一邊、走出 10 碼後整張圖一跳\n- 迷宮挑戰通用雷達改成圓形、沒有邊線：雷達外的小怪不再被卡在外框上，背景、地面、牆線的不透明度各自可調（設定在「迷宮挑戰通用雷達：用黑灰地形」底下：圓形雷達、雷達背景／地面／牆線不透明度，預設圓形、全部 100%）",
-    "LastUpdate": 1797011787,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.137/BossModReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.137/BossModReborn.zip",
+    "Changelog": "- 紛爭前線等 PvP 區域不再推預測減傷；手動佇列放出時被換成防禦、淨化、自癒、軍用聖靈藥就照換出來的送",
+    "LastUpdate": 1797086219,
     "CategoryTags": [
       "Jobs"
     ]
@@ -988,7 +988,7 @@
     "Author": "Taurenkey, Kagekazu",
     "Name": "Saucy",
     "InternalName": "Saucy",
-    "AssemblyVersion": "7.30.0.20",
+    "AssemblyVersion": "7.30.0.22",
     "Description": "金碟遊樂園多款小遊戲的自動化與輔助。\n- 九宮幻卡：自動對戰、出牌與重賽，追蹤缺卡與 NPC 解鎖狀態，可自動出售重複的卡片\n- 仙人微彩自動翻格並選出最佳的線；仙人仙彩自動填入號碼，扣款確認仍由你自己按\n- G.A.T.E.：暴風倖存者、空軍裝甲駕駛員、搶救小雛鳥大作戰等小遊戲自動化，可依時段走去報名（各有開關）\n- 金碟遊樂園導航：選擇活動地點自動前往；需搭配 vnavmesh，沒裝時改在地圖上標出目的地\n- 金碟幣收益統計；/saucy stop 一次停下所有自動化\n- 指令 /saucy 開啟主視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Saucy",
@@ -1010,10 +1010,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Saucy.png",
     "Punchline": "自動化金碟遊樂園的小遊戲與九宮幻卡。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.20/Saucy.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.20/Saucy.zip",
-    "Changelog": "- 孤樹無援：新增直送模式（預設關、每次手動按開始）：站在陸行鳥廣場的機台旁開局後不開砍樹畫面，直接送砍樹動作；可調每刀間隔、力量表區段、翻倍次數、局數與金碟幣下限\n- 孤樹無援：解題器記下的砍伐位置改成和遊戲送給伺服器的一致（指針落在一格的後半段時不再記錯一格）",
-    "LastUpdate": 1796977996,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.22/Saucy.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.22/Saucy.zip",
+    "Changelog": "- 仙人仙彩新增「自己跟獎品兌換員對話時自動領獎」（預設關）：開獎結果視窗自動按「關閉」、「要繼續進行交換嗎？」自動按「是」；移動、關掉選項或急停就退開",
+    "LastUpdate": 1797085854,
     "CategoryTags": [
       "Minigames"
     ]
@@ -1262,7 +1262,7 @@
     "Author": "Team Wrath",
     "Name": "Wrath Combo",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "7.30.0.62",
+    "AssemblyVersion": "7.30.0.63",
     "Description": "把連擊與互斥技能整合到單一按鍵的職業循環插件，PvE、PvP 皆可用。\n- 多數職業提供單鍵循環，也可逐項自訂要整合哪些技能\n- 自動循環：依設定自動執行輸出與治療循環；治療職業與赤魔道士等可自動復活倒地的隊友\n- 搭配 BossModReborn：依模組預告打斷或眩暈危險讀條、在死刑與全體傷害前開減傷，要求停手的機制期間暫停出招\n- 搭配 DailyDuty：怪物通緝令自動開打指定的目標可在戰鬥外直接出手\n- 可作為 AutoDuty 的戰鬥循環\n- 指令 /wrath 開啟主視窗，/wrath auto 切換自動循環\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/WrathCombo",
@@ -1289,12 +1289,12 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/WrathCombo.png",
-    "Changelog": "- 近戰／遠程物理：固定比例大招（死者宮殿 180 層黃道隕石，扣 80%）前 HP 不夠時，內丹排在所有能力技之前；這類大招不開團減（兩項預設開，可在設定關）",
+    "Changelog": "- 治療職業：自己血量低於 60% 又被 2 隻以上敵人盯上時，自動復活先不拉人（可在設定調整，0＝關閉）\n- 診斷：手動按鍵的「被哪個功能換掉」紀錄不再把遊戲自己的升級替換算到功能頭上（只影響 log）\n- PvP：騎坐騎時自動下坐騎（坐騎鍵）不再被緊急自癒／緊急防禦／快速淨化換成防禦或自癒\n- 診斷：首領本身被選中、名牌判斷卻說不在首領戰時，記一行 [首領判斷]（名牌種類、區域、首領編號），每個區域只記一次（插件行為不變）\n- 召喚：88 級前守護之光只有 1 層時，低血量自保開著就不再滿血放掉，整層留給血量低於門檻時用；88 級起照舊\n- 自動復活：新增「自己血量低於此值時先不自動復活」（被 2 隻以上敵人選中才算），即刻詠唱與 GCD 先留給自保；出廠 0＝照舊\n- 機工士：熱度滿 100 時不再為了等野火對齊扣著超荷，野火還要 10 秒以上才轉好就先開，避免熱度溢出\n- 赤魔、戰士：雜兵血量門檻不再誤擋首領，目標本身是首領時最後 25% 照常開鼓勵、魔元化與原初的解放",
     "Punchline": "把連擊與互斥技能整合到單一按鍵，並可自動循環。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.62/WrathCombo.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.62/WrathCombo.zip",
-    "LastUpdate": 1796981854,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.63/WrathCombo.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.63/WrathCombo.zip",
+    "LastUpdate": 1797086234,
     "CategoryTags": [
       "Jobs"
     ]
@@ -1789,7 +1789,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "TC Toolbox",
     "InternalName": "TCToolbox",
-    "AssemblyVersion": "7.30.0.67",
+    "AssemblyVersion": "7.30.0.68",
     "Description": "台服自製的工具箱，把許多獨立的小功能做成模組，在設定視窗逐一開關。只有少數純顯示、只寫紀錄或備份設定的模組預設開啟，其餘預設關閉。\n- 背包・裝備：右鍵快速搬移道具、交易視窗右鍵放入道具、背包一鍵收納、僱員批次取回、製作清單缺料與採買\n- 戰鬥・小隊：隊員招募的過濾、排序與自動刷新，F.A.T.E. 總覽與導航，天書奇談換格建議，紛爭前線目標面板與戰績\n- 公會・生活：角色總覽、公會合建素材一鍵全交、公會特效自動使用、自動園圃作業、自動餵食陸行鳥\n- 介面・雜項：周邊玩家統計、換世界與副本區面板、DailyDuty 未完成任務清單、插件設定自動備份\n- 急停模組：開啟後可用熱鍵或 /tcstopall 把所有會自己動的插件一次叫停\n- 指令 /tctoolbox 開啟設定視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TCToolbox",
@@ -1814,10 +1814,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TCToolbox.png",
     "Punchline": "台服自製工具箱：背包、戰鬥、公會與介面的小功能模組。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.67/TCToolbox.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.67/TCToolbox.zip",
-    "Changelog": "- 移除「深層迷宮陷阱與寶藏顯示到 Mappy」：深層迷宮沒有遊戲地圖，這個功能一直無法在深宮顯示標記；陷阱與寶藏請看 BossModReborn 深層迷宮雷達",
-    "LastUpdate": 1796999297
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.68/TCToolbox.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.68/TCToolbox.zip",
+    "Changelog": "- 前線戰績：中途加入的紛爭前線不再標成「從開場起」，全程在場卻漏收開場資料時也不再標成「中途開始」；沒收到勝利分數時改顯示這張圖平常的勝利分數並標「（預設）」",
+    "LastUpdate": 1797086239
   },
   {
     "Author": "daemitus, MidoriKami",
