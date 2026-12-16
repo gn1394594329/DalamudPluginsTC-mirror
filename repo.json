@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.169",
+    "AssemblyVersion": "7.30.0.170",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.169/BossModReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.169/BossModReborn.zip",
-    "Changelog": "- 桑多利亞：第二巡行 第一首領：左右手猛擊的預告後，大範圍的致命猛擊改在正確時間標示\n- 阿卡狄亞登天鬥技場 次重量級4（呼嘯之劍）：每組第一輪崩塌改用實際讀條時間標示\n- 朱諾：第一巡行 最終首領：本影爆碎後的第一道本影波動改在正確時間標示\n- 巴特拉爾、五頭巨龍、祖爾宛：無讀條順劈改為也依首領當下朝向預警\n- 甌博訥修道院「黑暗十字軍」：新增模組，新烈光全體傷害有預告、地獄波動直線、圓形場地\n- 死化奇美拉討伐戰：側頭瞬發吐息改標在正確的一側、兩招咆哮加打斷提示、小顆嘈雜的噪音爆炸時間修正\n- 騎神托爾丹（圓桌騎士殲滅戰）：首領施法後的第一下普攻改為也依首領當下朝向預警，「阿斯卡隆之光」七連擊後預告「萬物終結」全體傷害\n- 塔利亞、甌博訥、佐拉加殲滅戰：補上 8 招無法躲避的全體傷害預告，讓減傷看得到\n- 新增紅玉火山獄之蓋與地脈靈燈天狼星燈塔的整座副本障礙物圖：沒有啟用中的首領模組時 AI 尋路會避開牆\n- 新增漂流海域賽蓮海、惡夢樂園迷途鬼區的整座副本障礙物圖（首領之間的路上）：沒有啟用中的首領模組時 AI 尋路會避開牆",
-    "LastUpdate": 1797436891,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.170/BossModReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.170/BossModReborn.zip",
+    "Changelog": "- 阿卡狄亞登天鬥技場 輕量級3：金臂鉤連擊的兩段標示改在實際命中時間",
+    "LastUpdate": 1797441094,
     "CategoryTags": [
       "Jobs"
     ]
